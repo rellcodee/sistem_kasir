@@ -1,0 +1,40 @@
+### Tambah produk baru
+POST http://localhost:3000/produk
+Content-Type: application/json
+
+{
+  "NamaProduk": "Kopi Hitam",
+  "Harga": 12000
+}
+
+###
+POST http://localhost:3000/pelanggan
+Content-Type: application/json
+
+{
+    "NamaPelanggan": "Siti Aminah",
+    "Alamat": "Komplek Mawar Indah Blok A No. 1",
+    "NomorTelepon": "081122334455"
+}
+
+###
+
+POST http://localhost:3000/penjualan
+Content-Type: application/json
+
+{
+  "TanggalPenjualan": "2025-11-18",
+  "TotalHarga": 12000,
+  "PelangganID": 1
+}
+
+###
+POST http://localhost:3000/detailpenjualan
+Content-Type: application/json
+
+{
+  "PenjualanID": 1,
+  "ProdukID": 1,
+  "JumlahProduk": 1,
+  "Subtotal": 12000
+}

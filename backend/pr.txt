@@ -1,0 +1,62 @@
+3. Ini masuk pelajaran apa?
+
+Ini bagian FULLSTACK BASIC:
+
+✔ HTTP Request & Response
+
+GET, POST, PUT, DELETE.
+
+✔ REST API
+
+Backend menyediakan array JSON untuk dikonsumsi frontend.
+
+✔ Frontend → Axios
+
+React pakai axios buat ambil data.
+
+✔ State Management (React)
+
+React simpan data, render ulang UI.
+
+✔ Component Architecture
+
+Tabel, form, list, tombol jadi komponen terpisah.
+
+
+
+
+
+
+PR>>>>>
+
+(1) Cara kerja request–response
+
+Siapa yang kirim data
+
+Siapa yang nerima data
+
+Bagaimana format datanya (JSON)
+
+(2) Cara React menampilkan data
+
+state
+
+props
+
+useEffect (buat get data)
+
+(3) Cara komponen berkomunikasi
+
+Parent → kasih data via props
+
+Child → ngirim aksi (event) via prop fungsi
+
+(4) CRUD fullstack alurnya
+
+GET → ambil data
+
+POST → tambah data
+
+PUT → update data
+
+DELETE → hapus data
